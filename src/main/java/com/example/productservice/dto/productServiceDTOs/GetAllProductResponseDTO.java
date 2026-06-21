@@ -4,6 +4,7 @@ import com.example.productservice.model.Product;
 import lombok.Getter;
 import lombok.Setter;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Getter
@@ -15,6 +16,7 @@ public class GetAllProductResponseDTO {
     public static GetAllProductResponseDTO fromProductList(List<Product> products)
     {
         GetAllProductResponseDTO responseDTO = new GetAllProductResponseDTO();
+        responseDTO.setProductList(new ArrayList<>());
 
         for(Product product : products)
         {
